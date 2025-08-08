@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Quieres ser mi novia?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="pregunta">¿Quieres ser mi novia?</h1>
+
+    <div id="opciones">
+      <button onclick="responder('si')" class="btn si">Sí 💖</button>
+      <button onclick="responder('no')" class="btn no">No 😢</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+
+  <!-- Librería de confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
